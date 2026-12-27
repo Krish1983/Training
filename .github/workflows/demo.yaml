@@ -11,6 +11,12 @@ jobs:
     steps:
       - name: Print Hello
         run: echo "Hello from github actions"
+      - name: Print bye
+        run: |
+             pwd
+             ls -la
+             who am i
+             whoami
 
 concurrency:
   group: my-first-workflow
