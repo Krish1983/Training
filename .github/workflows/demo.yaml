@@ -1,10 +1,17 @@
+
 name: My first Github actions workflow
+
 on:
- workflow_dispatch:
+  workflow_dispatch:
+
 jobs:
- hello:
-  runs-on: ubuntu-latest
-steps:
- - name: Print Hello
-   run:  echo "Hello from github actions"concurrency: 
-   
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Hello
+        run: echo "Hello from github actions"
+
+concurrency:
+  group: my-first-workflow
+  cancel-in-progress: true
